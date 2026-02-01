@@ -1,0 +1,215 @@
+[
+    {
+        "id": "1",
+        "name": "Silky Wrap Dress",
+        "slug": "silky-wrap-dress",
+        "description": "Elegant wrap dress in premium silk blend fabric",
+        "price": 245.00,
+        "images": [
+            "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&q=80"
+        ],
+        "category": "women",
+        "rating": 4.8,
+        "reviewCount": 124,
+        "inStock": true,
+       
+        "sizes": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "colors": [
+            "Beige",
+            "Black",
+            "Cream"
+        ]
+    },
+    {
+        "id": "2",
+        "name": "Classic Trench Coat",
+        "slug": "classic-trench-coat",
+        "description": "Timeless trench coat in water-resistant cotton",
+        "price": 345.00,
+        "salePrice": 245.00,
+        "images": [
+            "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=800&q=80"
+        ],
+        "category": "women",
+        "rating": 4.9,
+        "reviewCount": 89,
+        "inStock": true,
+        "badge": "sale",
+        "sizes": [
+            "XS",
+            "S",
+            "M",
+            "L"
+        ],
+        "colors": [
+            "Sand",
+            "Black",
+            "Navy"
+        ]
+    },
+    {
+        "id": "3",
+        "name": "Oversized Poplin Shirt",
+        "slug": "oversized-poplin-shirt",
+        "description": "Relaxed fit poplin shirt in organic cotton",
+        "price": 89.00,
+        "images": [
+            "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=800&q=80"
+        ],
+        "category": "women",
+        "rating": 4.6,
+        "reviewCount": 156,
+        "inStock": true,
+        "sizes": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "colors": [
+            "White",
+            "Blue",
+            "Cream"
+        ]
+    },
+    {
+        "id": "4",
+        "name": "Wide Leg Linen Pants",
+        "slug": "wide-leg-linen-pants",
+        "description": "Flowing wide leg pants in breathable linen",
+        "price": 125.00,
+        "images": [
+            "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80"
+        ],
+        "category": "women",
+        "rating": 4.7,
+        "reviewCount": 203,
+        "inStock": true,
+        "badge": "new",
+        "sizes": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "colors": [
+            "Beige",
+            "White",
+            "Black"
+        ]
+    },
+    {
+        "id": "5",
+        "name": "Cashmere Turtleneck",
+        "slug": "cashmere-turtleneck",
+        "description": "Luxurious 100% cashmere turtleneck sweater",
+        "price": 285.00,
+        "images": [
+            "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=800&q=80"
+        ],
+        "category": "women",
+        "rating": 5.0,
+        "reviewCount": 67,
+        "inStock": true,
+        "badge": "",
+        "sizes": [
+            "XS",
+            "S",
+            "M",
+            "L"
+        ],
+        "colors": [
+            "Camel",
+            "Black",
+            "Cream",
+            "Grey"
+        ]
+    },
+    {
+        "id": "6",
+        "name": "Tailored Wool Blazer",
+        "slug": "tailored-wool-blazer",
+        "description": "Structured blazer in premium wool blend",
+        "price": 395.00,
+        "images": [
+            "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80"
+        ],
+        "category": "women",
+        "rating": 4.8,
+        "reviewCount": 92,
+        "inStock": false,
+        "sizes": [
+            "XS",
+            "S",
+            "M",
+            "L"
+        ],
+        "colors": [
+            "Black",
+            "Navy",
+            "Camel"
+        ]
+    },
+    {
+        "id": "7",
+        "name": "Silk Midi Skirt",
+        "slug": "silk-midi-skirt",
+        "description": "Flowing midi skirt in pure silk",
+        "price": 195.00,
+        "salePrice": 145.00,
+        "images": [
+            "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=800&q=80"
+        ],
+        "category": "women",
+        "rating": 4.7,
+        "reviewCount": 118,
+        "inStock": true,
+        "badge": "sale",
+        "sizes": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "colors": [
+            "Black",
+            "Cream",
+            "Sage"
+        ]
+    },
+    {
+        "id": "8",
+        "name": "Merino Wool Cardigan",
+        "slug": "merino-wool-cardigan",
+        "description": "Soft merino wool cardigan with button closure",
+        "price": 165.00,
+        "images": [
+            "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=800&q=80"
+        ],
+        "category": "women",
+        "rating": 4.9,
+        "reviewCount": 145,
+        "inStock": true,
+        "sizes": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "colors": [
+            "Oatmeal",
+            "Black",
+            "Navy"
+        ]
+    }
+]

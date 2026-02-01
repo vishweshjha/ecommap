@@ -1,65 +1,76 @@
-import Image from "next/image";
+import { Metadata } from "next";
+import HeroBanner from "@/components/organisms/HeroBanner";
+import CategoryShowcase from "@/components/organisms/CategoryShowcase";
+import NewsletterSection from "@/components/organisms/NewsletterSection";
+import FeatureIcons from "@/components/organisms/FeatureIcons";
+import HomeProductCard from "@/components/molecules/HomeProductCard";
+import Link from "@/components/atoms/Link";
+import { getBestSellers } from "@/lib/api/products";
+import { generateSEO } from "@/lib/utils/seo";
 
-export default function Home() {
+export const metadata: Metadata = generateSEO({
+  title: "Home",
+  description:
+    "Discover quiet luxury redefined. Timeless silhouettes crafted with meticulous attention to detail. Shop Nam's Ropa.",
+  canonical: "/",
+});
+
+export default async function HomePage() {
+  debugger;
+  const bestSellers = await getBestSellers();
+  console.log(bestSellers);
+
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      {/* Hero */}
+      <HeroBanner
+        title="Quiet Luxury Redefined."
+        description="Discover our Autumn/Winter 2024 collection. Timeless silhouettes crafted with meticulous attention to detail."
+        ctaPrimaryText="SHOP COLLECTION"
+        ctaPrimaryHref="/products/women"
+        ctaSecondaryText="LOOKBOOK"
+        ctaSecondaryHref="/lookbook"
+        backgroundImage="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1920&q=80"
+      />
+
+      {/* Best Sellers */}
+      <section className="section-spacing bg-white">
+        <div className="container">
+          <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-10">
+            <div className="text-center sm:text-left">
+              <p className="text-xs font-medium text-neutral-500 tracking-widest uppercase mb-2">
+                CURATED FAVORITES
+              </p>
+              <h2 className="text-3xl md:text-4xl font-sans font-semibold text-neutral-900">
+                Best Sellers
+              </h2>
+            </div>
+            <div className="text-center sm:text-right">
+              <Link
+                href="/products/women"
+                className="text-xs font-medium text-neutral-500 tracking-widest uppercase underline hover:no-underline transition-all"
+              >
+                SEE ALL PRODUCTS
+              </Link>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6 lg:gap-8">
+            {bestSellers.map((product) => (
+              <HomeProductCard key={product.id} product={product} />
+            ))}
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      </section>
+
+      {/* Category Showcase: 2x3 grid */}
+      <CategoryShowcase />
+
+      {/* Newsletter: two-column form + image */}
+      <NewsletterSection />
+
+      {/* Feature icons */}
+      <FeatureIcons />
+    </>
   );
 }
